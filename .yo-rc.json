@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.19.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "inventory-app",
+    "libraryId": "0bc466a7-c12b-48f4-8990-bb9c9a6b5a0f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "InventoryApp",
+    "solutionShortDescription": "InventoryApp description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

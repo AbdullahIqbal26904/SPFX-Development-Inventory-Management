@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "inventory-manager-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/inventoryManager/InventoryManagerWebPart.js",
+          "manifest": "./src/webparts/inventoryManager/InventoryManagerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "InventoryManagerWebPartStrings": "lib/webparts/inventoryManager/loc/{locale}.js"
+  }
+}

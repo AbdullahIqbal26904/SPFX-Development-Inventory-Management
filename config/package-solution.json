@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "inventory-app-client-side-solution",
+    "id": "0bc466a7-c12b-48f4-8990-bb9c9a6b5a0f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "InventoryApp description"
+      },
+      "longDescription": {
+        "default": "InventoryApp description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "inventory-app Feature",
+        "description": "The feature that activates elements of the inventory-app solution.",
+        "id": "11ce043c-1ec2-4925-bb3e-b10b1a5539aa",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/inventory-app.sppkg"
+  }
+}
